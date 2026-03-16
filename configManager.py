@@ -37,8 +37,13 @@ def view_settings(settings):
             output += f"{key.capitalize()}: {val}\n"
         return output
 
-# print(add_setting({'theme': 'light'}, ('THEME', 'dark')))
-# print(add_setting({'theme': 'light'}, ('volume', 'high')))
-# print(update_setting({'theme': 'light'}, ('theme', 'dark')))
-# print(view_settings({'theme': 'dark', 'notifications': 'enabled', 'volume': 'high'}))
+print(add_setting({'theme': 'light'}, ('THEME', 'dark')))
+print(add_setting({'theme': 'light'}, ('volume', 'high')))
+print(update_setting({'theme': 'light'}, ('theme', 'dark')))
+print(delete_setting({'theme': 'light'}, 'theme'))
+print(view_settings({'theme': 'dark', 'notifications': 'enabled', 'volume': 'high'}))
+print(add_setting(test_settings, ('test', 'butt')))
+print(update_setting(test_settings, ('Theme', 'light')))
+print(delete_setting(test_settings, 'Volume'))
+print(view_settings(test_settings))
 
